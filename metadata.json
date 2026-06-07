@@ -1,0 +1,5 @@
+{
+  "name": "NeuroMesh Extractor",
+  "description": "Next-gen intelligent document processing using simulated SAM2 mesh technology and Gemini AI for unstructured data mapping. Includes REST API, MCP integration, and Webhook exports.",
+  "requestFramePermissions": []
+}
